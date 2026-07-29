@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PrettyNaari | Trendy Anti-Tarnish Jewellery — Pune, India</title>
+  <meta name="description" content="Discover PrettyNaari: Trendy, minimalist, anti-tarnish jewellery. Prepaid Orders Only. Delivering Pan India from Pune. Shop rings, necklaces, bangles and more.">
+  <meta name="theme-color" content="#1e1220">
+  <meta property="og:title" content="PrettyNaari | Trendy Anti-Tarnish Jewellery">
+  <meta property="og:description" content="Trendy, minimalist, anti-tarnish jewellery. Pan India Delivery. Prepaid Only. Pune, India">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{--pink:#d4517a;--rose:#f7c5d5;--purple:#7c3a6d;--cream:#fdf6f0;--dark:#1e1220;--mid:#4a2040;--light:#fdeef5;--grad:linear-gradient(135deg,#d4517a,#7c3a6d)}
+    html{scroll-behavior:smooth}
+    body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--dark);overflow-x:hidden}
+    img{max-width:100%;display:block}
+    a{text-decoration:none;color:inherit}
+    ul{list-style:none}
+    button{cursor:pointer;border:none;background:none;font-family:inherit}
+    h1,h2,h3,h4{font-family:'Playfair Display',serif;line-height:1.2}
+    .section-tag{font-family:'DM Sans',sans-serif;font-size:.72rem;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--purple);display:flex;align-items:center;gap:8px}
+    .section-tag::before{content:'';display:inline-block;width:20px;height:2px;background:var(--grad);border-radius:2px}
+    .container{max-width:1200px;margin:0 auto;padding:0 20px}
+    /* NAV */
+    header{position:sticky;top:0;z-index:1000;background:var(--dark);border-bottom:1px solid rgba(212,81,122,.3);box-shadow:0 2px 20px rgba(0,0,0,.3)}
+    nav{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;max-width:1200px;margin:0 auto}
+    .logo{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;background:linear-gradient(90deg,#f7c5d5,#d4517a);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;flex-shrink:0}
+    .logo em{font-style:italic;font-weight:400}
+    .nav-links{display:flex;gap:28px;align-items:center}
+    .nav-links a{color:rgba(255,255,255,.85);font-size:.78rem;font-weight:500;letter-spacing:1.5px;text-transform:uppercase;transition:color .2s}
+    .nav-links a:hover{color:var(--rose)}
+    .nav-right{display:flex;align-items:center;gap:20px}
+    .cart-btn{position:relative;color:#fff;font-size:1.2rem;display:flex;align-items:center}
+    .cart-badge{position:absolute;top:-8px;right:-10px;background:var(--pink);color:#fff;font-size:.65rem;font-weight:700;width:18px;height:18px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+    .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;background:none;border:none}
+    .hamburger span{display:block;width:24px;height:2px;background:#fff;border-radius:2px;transition:all .3s}
+    .hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+    .hamburger.open span:nth-child(2){opacity:0}
+    .hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+    .mobile-menu{display:none;flex-direction:column;background:var(--dark);border-top:1px solid rgba(212,81,122,.2);max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s}
+    .mobile-menu.open{max-height:500px;padding:16px 0 20px}
+    .mobile-menu a{color:rgba(255,255,255,.85);font-size:.9rem;font-weight:500;letter-spacing:1px;text-transform:uppercase;padding:12px 24px;display:block;border-bottom:1px solid rgba(255,255,255,.06);transition:color .2s,background .2s}
+    .mobile-menu a:hover{color:var(--rose);background:rgba(212,81,122,.08)}
+    /* ANNOUNCE */
+    .announce{background:var(--grad);color:#fff;text-align:center;font-size:.8rem;font-weight:600;letter-spacing:1px;padding:10px 20px;display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap}
+    .announce span{opacity:.5}
+    /* HERO */
+    .hero{position:relative;height:90vh;min-height:500px;overflow:hidden;display:flex;align-items:flex-end}
+    .hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+    .hero-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(30,18,32,.92) 0%,rgba(124,58,109,.35) 45%,rgba(0,0,0,.05) 100%)}
+    .hero-content{position:relative;z-index:2;padding:48px 20px;max-width:1200px;margin:0 auto;width:100%}
+    .hero-content h1{font-size:clamp(2rem,5.5vw,4rem);color:#fff;font-style:italic;letter-spacing:1px;line-height:1.15;text-shadow:0 2px 20px rgba(0,0,0,.4)}
+    .hero-content p{color:rgba(255,255,255,.85);font-size:clamp(.9rem,2vw,1.1rem);margin-top:16px;letter-spacing:.5px}
+    .hero-cta{display:inline-flex;align-items:center;gap:10px;margin-top:28px;background:var(--grad);color:#fff;padding:13px 30px;border-radius:50px;font-size:.9rem;font-weight:600;transition:transform .2s,box-shadow .2s}
+    .hero-cta:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(212,81,122,.45)}
+    .hero-badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+    .badge{background:rgba(255,255,255,.12);backdrop-filter:blur(8px);color:#fff;border:1px solid rgba(255,255,255,.2);padding:5px 14px;border-radius:50px;font-size:.75rem;font-weight:500}
+    /* SECTIONS */
+    section{padding:72px 20px}
+    .section-header{text-align:center;margin-bottom:48px}
+    .section-header .section-tag{justify-content:center;margin-bottom:12px}
+    .section-header h2{font-size:clamp(1.6rem,3.5vw,2.6rem);color:var(--dark)}
+    .section-header p{color:var(--mid);font-size:1rem;margin-top:12px;max-width:520px;margin-left:auto;margin-right:auto;line-height:1.7}
+    /* CATEGORIES */
+    .categories-section{background:var(--light)}
+    .categories-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:16px;max-width:1200px;margin:0 auto}
+    .cat-card{background:#fff;border-radius:16px;overflow:hidden;text-align:center;padding-bottom:14px;box-shadow:0 2px 12px rgba(124,58,109,.07);transition:transform .3s,box-shadow .3s;cursor:pointer}
+    .cat-card:hover{transform:translateY(-4px);box-shadow:0 8px 24px rgba(212,81,122,.15)}
+    .cat-card img{width:100%;height:140px;object-fit:cover}
+    .cat-card .cat-name{font-size:.8rem;font-weight:600;color:var(--dark);margin-top:10px;letter-spacing:.5px}
+    /* PRODUCTS */
+    .products-section{background:var(--cream)}
+    .products-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:24px;max-width:1200px;margin:0 auto}
+    .product-card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 16px rgba(124,58,109,.08);transition:transform .3s,box-shadow .3s;position:relative}
+    .product-card:hover{transform:translateY(-6px);box-shadow:0 12px 32px rgba(124,58,109,.16)}
+    .product-card img{width:100%;height:280px;object-fit:cover;transition:transform .4s}
+    .product-card:hover img{transform:scale(1.04)}
+    .badge-new{position:absolute;top:12px;left:12px;background:var(--grad);color:#fff;font-size:.68rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:4px 10px;border-radius:50px}
+    .product-info{padding:16px}
+    .product-info .cat{font-size:.7rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--pink)}
+    .product-info h3{font-size:.98rem;margin-top:4px;color:var(--dark);font-family:'DM Sans',sans-serif;font-weight:600}
+    .product-info .price{font-size:.9rem;color:var(--purple);font-weight:700;margin-top:6px}
+    .product-info .price del{color:#bbb;font-weight:400;font-size:.8rem;margin-right:4px}
+    .shop-btn{display:block;width:100%;margin-top:10px;background:var(--grad);color:#fff;text-align:center;padding:9px;border-radius:50px;font-size:.82rem;font-weight:600;transition:opacity .2s,transform .2s}
+    .shop-btn:hover{opacity:.9;transform:scale(.98)}
+    /* FEATURED */
+    .featured-section{background:#fff}
+    .featured-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;max-width:1200px;margin:0 auto}
+    .featured-grid.reverse{direction:rtl}
+    .featured-grid.reverse > *{direction:ltr}
+    .featured-img{border-radius:20px;overflow:hidden;box-shadow:0 8px 40px rgba(124,58,109,.12)}
+    .featured-img img{width:100%;height:420px;object-fit:cover;display:block}
+    .featured-text .section-tag{margin-bottom:12px}
+    .featured-text h2{font-size:clamp(1.5rem,3vw,2.2rem);color:var(--dark);line-height:1.25}
+    .featured-text p{color:var(--mid);font-size:.97rem;line-height:1.8;margin-top:16px}
+    .cta-link{display:inline-flex;align-items:center;gap:8px;margin-top:24px;background:var(--grad);color:#fff;padding:11px 26px;border-radius:50px;font-size:.88rem;font-weight:600;transition:transform .2s,box-shadow .2s}
+    .cta-link:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(212,81,122,.35)}
+    .usp-list{margin-top:20px;display:flex;flex-direction:column;gap:10px}
+    .usp-item{display:flex;align-items:center;gap:10px;font-size:.88rem;color:var(--mid)}
+    .usp-icon{width:32px;height:32px;border-radius:50%;background:var(--light);display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0}
+    /* STEPS */
+    .order-section{background:#fff}
+    .steps-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:24px;max-width:1100px;margin:0 auto}
+    .step-card{text-align:center;padding:28px 20px;background:var(--light);border-radius:16px;border:2px solid transparent;transition:border-color .3s,transform .3s}
+    .step-card:hover{border-color:var(--rose);transform:translateY(-4px)}
+    .step-num{width:48px;height:48px;border-radius:50%;background:var(--grad);color:#fff;font-size:1.1rem;font-weight:700;font-family:'Playfair Display',serif;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+    .step-card h3{font-size:.95rem;font-family:'DM Sans',sans-serif;font-weight:700;color:var(--dark)}
+    .step-card p{font-size:.82rem;color:var(--mid);margin-top:6px;line-height:1.6}
+    /* TIPS */
+    .tips-section{background:var(--light)}
+    .tips-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px;max-width:1200px;margin:0 auto}
+    .tip-card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 16px rgba(124,58,109,.07);transition:transform .3s,box-shadow .3s}
+    .tip-card:hover{transform:translateY(-5px);box-shadow:0 12px 32px rgba(124,58,109,.14)}
+    .tip-card img{width:100%;height:200px;object-fit:cover}
+    .tip-body{padding:20px}
+    .tip-body .cat{font-size:.68rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--pink)}
+    .tip-body h3{font-size:1rem;margin-top:6px;color:var(--dark);line-height:1.4}
+    .tip-body .read{font-size:.75rem;color:var(--purple);font-weight:600;margin-top:10px;text-transform:uppercase;letter-spacing:1px}
+    /* REVIEWS */
+    .reviews-section{background:var(--dark);padding:72px 20px}
+    .reviews-section .section-header h2{color:#fff}
+    .reviews-section .section-header p{color:rgba(255,255,255,.6)}
+    .reviews-section .section-tag{color:var(--rose)}
+    .reviews-section .section-tag::before{background:var(--rose)}
+    .reviews-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;max-width:1100px;margin:0 auto}
+    .review-card{background:rgba(255,255,255,.07);border:1px solid rgba(247,197,213,.15);border-radius:16px;padding:24px;backdrop-filter:blur(8px)}
+    .stars{color:#f5a623;font-size:1rem;letter-spacing:2px;margin-bottom:10px}
+    .review-card p{color:rgba(255,255,255,.82);font-size:.9rem;line-height:1.7;font-style:italic}
+    .reviewer{margin-top:14px;display:flex;align-items:center;gap:10px}
+    .reviewer-avatar{width:36px;height:36px;border-radius:50%;background:var(--grad);display:flex;align-items:center;justify-content:center;font-size:.85rem;font-weight:700;color:#fff;flex-shrink:0}
+    .reviewer-info small{display:block;font-size:.72rem;color:rgba(255,255,255,.4);margin-top:2px}
+    .reviewer-info strong{font-size:.85rem;color:rgba(255,255,255,.9)}
+    /* INSTA */
+    .insta-section{background:var(--light);padding:72px 20px}
+    .insta-handle{font-family:'Playfair Display',serif;font-size:clamp(1.5rem,3.5vw,2.4rem);text-align:center;color:var(--dark);margin-bottom:32px}
+    .insta-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;max-width:800px;margin:0 auto;border-radius:12px;overflow:hidden}
+    .insta-cell{position:relative;aspect-ratio:1;overflow:hidden;cursor:pointer}
+    .insta-cell img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+    .insta-cell:hover img{transform:scale(1.06)}
+    .insta-overlay{position:absolute;inset:0;background:rgba(212,81,122,0);display:flex;align-items:center;justify-content:center;transition:background .3s;font-size:2rem;opacity:0;transition:opacity .3s,background .3s}
+    .insta-cell:hover .insta-overlay{background:rgba(212,81,122,.45);opacity:1}
+    .insta-follow{text-align:center;margin-top:28px}
+    .insta-follow a{display:inline-flex;align-items:center;gap:8px;background:var(--grad);color:#fff;padding:12px 28px;border-radius:50px;font-size:.9rem;font-weight:600;transition:transform .2s,box-shadow .2s}
+    .insta-follow a:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(212,81,122,.4)}
+    /* FOOTER */
+    footer{background:linear-gradient(135deg,var(--dark) 0%,#3a1535 100%);color:rgba(255,255,255,.75);padding:56px 20px 24px}
+    .footer-inner{max-width:1200px;margin:0 auto}
+    .footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.08)}
+    .footer-brand .logo{font-size:1.3rem;margin-bottom:12px;display:inline-block}
+    .footer-brand p{font-size:.82rem;line-height:1.7;color:rgba(255,255,255,.5);margin-bottom:16px}
+    .social-links{display:flex;gap:10px}
+    .social-link{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;font-size:.9rem;transition:background .2s,transform .2s}
+    .social-link:hover{background:var(--pink);transform:translateY(-2px)}
+    .footer-col h4{font-family:'DM Sans',sans-serif;font-size:.8rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--rose);margin-bottom:16px}
+    .footer-col ul{display:flex;flex-direction:column;gap:9px}
+    .footer-col ul li a{font-size:.82rem;color:rgba(255,255,255,.5);transition:color .2s}
+    .footer-col ul li a:hover{color:var(--rose)}
+    .footer-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-top:24px}
+    .footer-bottom p{font-size:.75rem;color:rgba(255,255,255,.3)}
+    .policy-links{display:flex;gap:16px}
+    .policy-links a{font-size:.75rem;color:rgba(255,255,255,.3);transition:color .2s}
+    .policy-links a:hover{color:var(--rose)}
+    
+    /* CART SIDEBAR */
+    .cart-overlay{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:2000;opacity:0;visibility:hidden;transition:all .3s}
+    .cart-overlay.open{opacity:1;visibility:visible}
+    .cart-sidebar{position:fixed;top:0;right:-400px;width:100%;max-width:400px;height:100vh;background:#fff;z-index:2001;display:flex;flex-direction:column;transition:right .4s ease;box-shadow:-5px 0 30px rgba(0,0,0,.2)}
+    .cart-sidebar.open{right:0}
+    .cart-header{display:flex;align-items:center;justify-content:space-between;padding:20px;border-bottom:1px solid #eee;background:var(--cream)}
+    .cart-header h2{font-family:'DM Sans',sans-serif;font-size:1.2rem;color:var(--dark);margin:0}
+    .close-cart{font-size:1.5rem;color:var(--dark);cursor:pointer;background:none;border:none}
+    .cart-items{flex:1;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:16px}
+    .cart-empty{text-align:center;color:var(--mid);margin-top:40px;font-size:.95rem}
+    .cart-item{display:flex;gap:16px;padding-bottom:16px;border-bottom:1px solid #f0f0f0}
+    .cart-item img{width:70px;height:70px;object-fit:cover;border-radius:8px}
+    .cart-item-info{flex:1}
+    .cart-item-title{font-size:.9rem;font-weight:600;color:var(--dark);margin-bottom:4px}
+    .cart-item-price{font-size:.85rem;color:var(--purple);font-weight:700}
+    .cart-item-actions{display:flex;align-items:center;justify-content:space-between;margin-top:10px}
+    .qty-controls{display:flex;align-items:center;gap:12px;background:var(--light);border-radius:50px;padding:4px 10px}
+    .qty-btn{background:none;border:none;font-size:1rem;color:var(--dark);cursor:pointer;display:flex;align-items:center;justify-content:center;width:20px;height:20px}
+    .qty-val{font-size:.85rem;font-weight:600;min-width:16px;text-align:center}
+    .remove-item{background:none;border:none;color:#d4517a;font-size:.75rem;font-weight:600;text-transform:uppercase;cursor:pointer;letter-spacing:1px}
+    .cart-footer{padding:20px;border-top:1px solid #eee;background:#fff}
+    .cart-total{display:flex;justify-content:space-between;font-size:1.1rem;font-weight:700;color:var(--dark);margin-bottom:16px}
+    .checkout-btn{display:block;width:100%;background:var(--grad);color:#fff;text-align:center;padding:14px;border-radius:50px;font-size:.95rem;font-weight:700;transition:opacity .2s;text-transform:uppercase;letter-spacing:1px}
+    .checkout-btn:hover{opacity:.9}
+    
+    /* CHECKOUT MODAL */
+    .checkout-modal{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:3000;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:all .3s}
+    .checkout-modal.open{opacity:1;visibility:visible}
+    .checkout-form-container{background:#fff;padding:32px;border-radius:20px;width:90%;max-width:500px;position:relative;max-height:90vh;overflow-y:auto}
+    .close-checkout{position:absolute;top:20px;right:20px;font-size:1.5rem;background:none;border:none;cursor:pointer}
+    .checkout-form-container h2{font-size:1.4rem;margin-bottom:20px;color:var(--dark)}
+    .form-group{margin-bottom:16px}
+    .form-group label{display:block;font-size:.85rem;font-weight:600;margin-bottom:6px;color:var(--mid)}
+    .form-group input,.form-group textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:8px;font-family:inherit;font-size:.9rem}
+    .form-group textarea{resize:vertical;min-height:80px}
+    
+    /* RESPONSIVE */
+    @media(max-width:960px){
+      .featured-grid{grid-template-columns:1fr;gap:28px}
+      .featured-grid.reverse{direction:ltr}
+      .footer-top{grid-template-columns:1fr 1fr}
+    }
+    @media(max-width:768px){
+      section{padding:52px 16px}
+      .nav-links{display:none}
+      .hamburger{display:flex}
+      nav{padding:12px 16px}
+      .hero{height:85vh}
+      .products-grid{grid-template-columns:repeat(2,1fr);gap:14px}
+      .product-card img{height:200px}
+      .categories-grid{grid-template-columns:repeat(3,1fr);gap:10px}
+      .cat-card img{height:110px}
+      .tips-grid{grid-template-columns:1fr}
+      .footer-top{grid-template-columns:1fr;gap:28px}
+      .footer-bottom{flex-direction:column;text-align:center}
+      .featured-img img{height:280px}
+      .reviews-section,.insta-section{padding:52px 16px}
+      .cart-sidebar{max-width:100%}
+    }
+    @media(max-width:480px){
+      .logo{font-size:1.25rem}
+      .products-grid{grid-template-columns:1fr 1fr;gap:10px}
+      .product-card img{height:180px}
+      .product-info h3{font-size:.85rem}
+      .hero-content h1{font-size:1.75rem}
+      .steps-grid{grid-template-columns:1fr 1fr;gap:14px}
+      .reviews-grid{grid-template-columns:1fr}
+      .announce{font-size:.7rem;padding:8px 10px;gap:6px}
+      .insta-grid{gap:2px}
+    }
+    @keyframes fadeInUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+    .fade-in{animation:fadeInUp .6s ease both}
+    .d1{animation-delay:.1s}.d2{animation-delay:.2s}.d3{animation-delay:.3s}
+  </style>
+</head>
+<body>
+
+<div class="announce">
+  <span>✨</span> Anti-Tarnish Jewellery — No Tarnish Guarantee <span>|</span>
+  Pan India Delivery <span>|</span>
+  Prepaid Orders Only — No COD
+</div>
+
+<header>
+  <nav>
+    <a href="#" class="logo">Pretty<em>Naari</em></a>
+    <div class="nav-links">
+      <a href="#collections">Collections</a>
+      <a href="#categories">Categories</a>
+      <a href="#how-to-order">How to Order</a>
+      <a href="#gift-ideas">Gift Ideas</a>
+      <a href="#style-tips">Style Tips</a>
+    </div>
+    <div class="nav-right">
+      <button class="cart-btn" id="open-cart" aria-label="Open Cart">
+        🛒<span class="cart-badge" id="cart-count">0</span>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#collections">Collections</a>
+    <a href="#categories">Categories</a>
+    <a href="#how-to-order">How to Order</a>
+    <a href="#gift-ideas">Gift Ideas</a>
+    <a href="#style-tips">Style Tips</a>
+  </div>
+</header>
+
+<section class="hero">
+  <img class="hero-img" src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?w=1600&q=80&auto=format&fit=crop" alt="PrettyNaari jewellery collection" loading="eager" fetchpriority="high">
+  <div class="hero-overlay"></div>
+  <div class="hero-content container">
+    <h1 class="fade-in">Trendy Jewellery,<br>Made for You</h1>
+    <p class="fade-in d1">Minimalist. Anti-Tarnish. Stunning — Delivering Pan India</p>
+    <div class="hero-badges fade-in d2">
+      <span class="badge">Anti-Tarnish</span>
+      <span class="badge">Pan India Shipping</span>
+      <span class="badge">Prepaid Only</span>
+      <span class="badge">Pune, India</span>
+    </div>
+    <a href="#collections" class="hero-cta fade-in d3">Shop Collection</a>
+  </div>
+</section>
+
+<section class="categories-section" id="categories">
+  <div class="section-header">
+    <div class="section-tag">Browse by Category</div>
+    <h2>Shop by Style</h2>
+    <p>From delicate rings to bold bangles — find your perfect look</p>
+  </div>
+  <div class="categories-grid container">
+    <div class="cat-card">
+      <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=300&h=300&q=80&auto=format&fit=crop" alt="Rings" loading="lazy">
+      <div class="cat-name">Rings</div>
+    </div>
+    <div class="cat-card">
+      <img src="https://images.unsplash.com/photo-1599643477877-530eb83abc8e?w=300&h=300&q=80&auto=format&fit=crop" alt="Necklaces" loading="lazy">
+      <div class="cat-name">Necklaces</div>
+    </div>
+    <div class="cat-card">
+      <img src="https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?w=300&h=300&q=80&auto=format&fit=crop" alt="Bangles" loading="lazy">
+      <div class="cat-name">Bangles</div>
+    </div>
+    <div class="cat-card">
+      <img src="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?w=300&h=300&q=80&auto=format&fit=crop" alt="Earrings" loading="lazy">
+      <div class="cat-name">Earrings</div>
+    </div>
+    <div class="cat-card">
+      <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?w=300&h=300&q=80&auto=format&fit=crop" alt="Bracelets" loading="lazy">
+      <div class="cat-name">Bracelets</div>
+    </div>
+    <div class="cat-card">
+      <img src="https://images.unsplash.com/photo-1616048056617-93b94a339009?w=300&h=300&q=80&auto=format&fit=crop" alt="Chain Sets" loading="lazy">
+      <div class="cat-name">Chain Sets</div>
+    </div>
+  </div>
+</section>
+
+<section class="products-section" id="collections">
+  <div class="section-header">
+    <div class="section-tag">New Arrivals</div>
+    <h2>Trending Right Now</h2>
+    <p>Our most-loved, most-shared pieces — restocked and ready to ship</p>
+  </div>
+  <div class="products-grid container">
+    <div class="product-card">
+      <span class="badge-new">Bestseller</span>
+      <img src="https://images.unsplash.com/photo-1608042314453-ae338d80c427?w=500&h=560&q=80&auto=format&fit=crop" alt="Anti-Tarnish Bangles Set" loading="lazy">
+      <div class="product-info">
+        <div class="cat">Bangles</div>
+        <h3>Anti-Tarnish Bangles Set 2.6"</h3>
+        <div class="price"><del>Rs. 599</del> Rs. 399</div>
+        <button class="shop-btn add-to-cart" data-id="p1" data-name="Anti-Tarnish Bangles Set 2.6&quot;" data-price="399" data-img="https://images.unsplash.com/photo-1608042314453-ae338d80c427?w=100&h=100&q=80&auto=format&fit=crop">Add to Cart</button>
+      </div>
+    </div>
+    <div class="product-card">
+      <span class="badge-new">New</span>
+      <img src="https://images.unsplash.com/photo-1599643477877-530eb83abc8e?w=500&h=560&q=80&auto=format&fit=crop" alt="Layered Necklace Set" loading="lazy">
+      <div class="product-info">
+        <div class="cat">Necklaces</div>
+        <h3>Minimalist Layered Necklace Set</h3>
+        <div class="price"><del>Rs. 549</del> Rs. 349</div>
+        <button class="shop-btn add-to-cart" data-id="p2" data-name="Minimalist Layered Necklace Set" data-price="349" data-img="https://images.unsplash.com/photo-1599643477877-530eb83abc8e?w=100&h=100&q=80&auto=format&fit=crop">Add to Cart</button>
+      </div>
+    </div>
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=500&h=560&q=80&auto=format&fit=crop" alt="Stacking Rings" loading="lazy">
+      <div class="product-info">
+        <div class="cat">Rings</div>
+        <h3>Stackable Midi Ring Set (5 pcs)</h3>
+        <div class="price"><del>Rs. 499</del> Rs. 299</div>
+        <button class="shop-btn add-to-cart" data-id="p3" data-name="Stackable Midi Ring Set (5 pcs)" data-price="299" data-img="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=100&h=100&q=80&auto=format&fit=crop">Add to Cart</button>
+      </div>
+    </div>
+    <div class="product-card">
+      <span class="badge-new">Restocked</span>
+      <img src="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?w=500&h=560&q=80&auto=format&fit=crop" alt="Drop Earrings" loading="lazy">
+      <div class="product-info">
+        <div class="cat">Earrings</div>
+        <h3>Pearl Drop Earrings — Anti-Tarnish</h3>
+        <div class="price"><del>Rs. 399</del> Rs. 249</div>
+        <button class="shop-btn add-to-cart" data-id="p4" data-name="Pearl Drop Earrings — Anti-Tarnish" data-price="249" data-img="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?w=100&h=100&q=80&auto=format&fit=crop">Add to Cart</button>
+      </div>
+    </div>
+    <div class="product-card">
+      <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?w=500&h=560&q=80&auto=format&fit=crop" alt="Chain Bracelet" loading="lazy">
+      <div class="product-info">
+        <div class="cat">Bracelets</div>
+        <h3>Gold Chain Bracelet — Adjustable</h3>
+        <div class="price"><del>Rs. 449</del> Rs. 279</div>
+        <button class="shop-btn add-to-cart" data-id="p5" data-name="Gold Chain Bracelet — Adjustable" data-price="279" data-img="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?w=100&h=100&q=80&auto=format&fit=crop">Add to Cart</button>
+      </div>
+    </div>
+    <div class="product-card">
+      <span class="badge-new">Popular</span>
+      <img src="https://images.unsplash.com/photo-1616048056617-93b94a339009?w=500&h=560&q=80&auto=format&fit=crop" alt="Combo Set" loading="lazy">
+      <div class="product-info">
+        <div class="cat">Combo</div>
+        <h3>BFF Matching Bangles Combo Set</h3>
+        <div class="price"><del>Rs. 999</del> Rs. 649</div>
+        <button class="shop-btn add-to-cart" data-id="p6" data-name="BFF Matching Bangles Combo Set" data-price="649" data-img="https://images.unsplash.com/photo-1616048056617-93b94a339009?w=100&h=100&q=80&auto=format&fit=crop">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="featured-section" id="about">
+  <div class="featured-grid container">
+    <div class="featured-img">
+      <img src="https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?w=700&h=840&q=80&auto=format&fit=crop" alt="PrettyNaari jewellery on model" loading="lazy">
+    </div>
+    <div class="featured-text">
+      <div class="section-tag">Our Promise</div>
+      <h2>Jewellery That Shines Every Single Day</h2>
+      <p>At PrettyNaari, we believe every girl deserves jewellery that feels luxurious without breaking the bank. Our anti-tarnish bangles, rings, necklaces and chains are designed for the modern naari who loves to express herself — effortlessly, every single day.</p>
+      <p>From delicate midi rings to bold chain bracelets, each piece is crafted with high-quality, skin-friendly materials that keep their shine wash after wash.</p>
+      <div class="usp-list">
+        <div class="usp-item"><div class="usp-icon">✨</div><span>Anti-tarnish coating — stays shiny for months</span></div>
+        <div class="usp-item"><div class="usp-icon">🤍</div><span>Skin-friendly, hypoallergenic materials</span></div>
+        <div class="usp-item"><div class="usp-icon">📦</div><span>Pan India delivery in 3 to 5 business days</span></div>
+        <div class="usp-item"><div class="usp-icon">🛒</div><span>Easy online ordering & secure checkout</span></div>
+      </div>
+      <a href="#collections" class="cta-link">Shop Now</a>
+    </div>
+  </div>
+</section>
+
+<section class="order-section" id="how-to-order">
+  <div class="section-header">
+    <div class="section-tag">Simple and Fast</div>
+    <h2>How to Order</h2>
+    <p>Ordering from PrettyNaari is super easy! Here's how it works:</p>
+  </div>
+  <div class="steps-grid container">
+    <div class="step-card">
+      <div class="step-num">1</div>
+      <h3>Browse</h3>
+      <p>Find your favourite pieces on our website and add them to cart.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-num">2</div>
+      <h3>Checkout</h3>
+      <p>Review your cart and fill in your delivery details securely.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-num">3</div>
+      <h3>Pay Online</h3>
+      <p>Send prepaid payment via UPI, PhonePe or GPay. No COD.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-num">4</div>
+      <h3>Delivered!</h3>
+      <p>Packed with love and delivered Pan India in 3 to 5 days.</p>
+    </div>
+  </div>
+  <div style="text-align:center;margin-top:36px">
+    <a href="#collections" class="hero-cta">Start Shopping</a>
+  </div>
+</section>
+
+<section class="featured-section" id="gift-ideas" style="background:var(--light)">
+  <div class="featured-grid reverse container">
+    <div class="featured-img">
+      <img src="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?w=700&h=840&q=80&auto=format&fit=crop" alt="Jewellery gift for her" loading="lazy">
+    </div>
+    <div class="featured-text">
+      <div class="section-tag">Gift Ideas</div>
+      <h2>Imagine He Gifted You This</h2>
+      <p>The most beautiful gift you can give? Jewellery she'll wear every day. Whether it's her birthday, anniversary, Diwali, or just because — a PrettyNaari piece tells her she's adored.</p>
+      <p>Our gift-ready packaging makes it extra special. Every order ships in a beautiful box with a personalized note option.</p>
+      <div class="usp-list">
+        <div class="usp-item"><div class="usp-icon">🎀</div><span>Gift-ready packaging included</span></div>
+        <div class="usp-item"><div class="usp-icon">💌</div><span>Custom message card on request</span></div>
+        <div class="usp-item"><div class="usp-icon">🎯</div><span>Budget-friendly from Rs. 249</span></div>
+      </div>
+      <a href="#collections" class="cta-link">Order a Gift</a>
+    </div>
+  </div>
+</section>
+
+<section class="tips-section" id="style-tips">
+  <div class="section-header">
+    <div class="section-tag">Style Tips</div>
+    <h2>Trending on PrettyNaari</h2>
+    <p>Outfit inspiration, styling guides and jewellery hacks for the modern naari</p>
+  </div>
+  <div class="tips-grid container">
+    <div class="tip-card">
+      <img src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?w=560&h=400&q=80&auto=format&fit=crop" alt="Anti-tarnish bangles styling" loading="lazy">
+      <div class="tip-body">
+        <div class="cat">New Arrivals</div>
+        <h3>Anti-Tarnish Bangles Are Having a Moment — Here's Why Every Naari Needs One</h3>
+        <div class="read">4 min read</div>
+      </div>
+    </div>
+    <div class="tip-card">
+      <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=560&h=400&q=80&auto=format&fit=crop" alt="Jewellery styling tips" loading="lazy">
+      <div class="tip-body">
+        <div class="cat">Style Tips</div>
+        <h3>10 Ways to Style Your Anti-Tarnish Jewellery for Every Occasion</h3>
+        <div class="read">6 min read</div>
+      </div>
+    </div>
+    <div class="tip-card">
+      <img src="https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?w=560&h=400&q=80&auto=format&fit=crop" alt="BFF matching jewellery" loading="lazy">
+      <div class="tip-body">
+        <div class="cat">BFF Goals</div>
+        <h3>BFF Matching Bangles: The Friendship Jewellery Trend Taking Over Instagram</h3>
+        <div class="read">5 min read</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews-section">
+  <div class="section-header">
+    <div class="section-tag">Customer Love</div>
+    <h2>What Our Naaris Say</h2>
+    <p>6,875+ happy customers and counting</p>
+  </div>
+  <div class="reviews-grid container">
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>"The bangles are absolutely gorgeous! They haven't tarnished even after 2 months of daily wear. Quality is so much better than I expected for the price. Will definitely order again!"</p>
+      <div class="reviewer">
+        <div class="reviewer-avatar">P</div>
+        <div class="reviewer-info"><strong>Priya M.</strong><small>Mumbai · Verified Buyer</small></div>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>"Ordered the ring set and necklace combo. Delivery was super fast — came in 3 days! The packaging was beautiful and the jewellery looks exactly like the Instagram photos."</p>
+      <div class="reviewer">
+        <div class="reviewer-avatar">S</div>
+        <div class="reviewer-info"><strong>Sneha K.</strong><small>Delhi · Verified Buyer</small></div>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>"Got matching bangles for me and my bestie as birthday gifts. Both of us obsessed! The anti-tarnish really works — we both swim and they still look new. Love PrettyNaari!"</p>
+      <div class="reviewer">
+        <div class="reviewer-avatar">A</div>
+        <div class="reviewer-info"><strong>Ananya R.</strong><small>Bengaluru · Verified Buyer</small></div>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★☆</div>
+      <p>"Amazing quality for such an affordable price. The earrings are lightweight and so pretty! Received so many compliments at work. Fast checkout system too."</p>
+      <div class="reviewer">
+        <div class="reviewer-avatar">R</div>
+        <div class="reviewer-info"><strong>Riya T.</strong><small>Pune · Verified Buyer</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="insta-section">
+  <div class="section-tag" style="justify-content:center;margin-bottom:8px">Follow Us</div>
+  <div class="insta-handle">@prettynaari on Instagram</div>
+  <div class="insta-grid container">
+    <div class="insta-cell">
+      <img src="https://images.unsplash.com/photo-1608042314453-ae338d80c427?w=400&h=400&q=80&auto=format&fit=crop" alt="PrettyNaari post 1" loading="lazy">
+      <div class="insta-overlay">📸</div>
+    </div>
+    <div class="insta-cell">
+      <img src="https://images.unsplash.com/photo-1599643477877-530eb83abc8e?w=400&h=400&q=80&auto=format&fit=crop" alt="PrettyNaari post 2" loading="lazy">
+      <div class="insta-overlay">📸</div>
+    </div>
+    <div class="insta-cell">
+      <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=400&h=400&q=80&auto=format&fit=crop" alt="PrettyNaari post 3" loading="lazy">
+      <div class="insta-overlay">📸</div>
+    </div>
+    <div class="insta-cell">
+      <img src="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?w=400&h=400&q=80&auto=format&fit=crop" alt="PrettyNaari post 4" loading="lazy">
+      <div class="insta-overlay">📸</div>
+    </div>
+    <div class="insta-cell">
+      <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?w=400&h=400&q=80&auto=format&fit=crop" alt="PrettyNaari post 5" loading="lazy">
+      <div class="insta-overlay">📸</div>
+    </div>
+    <div class="insta-cell">
+      <img src="https://images.unsplash.com/photo-1616048056617-93b94a339009?w=400&h=400&q=80&auto=format&fit=crop" alt="PrettyNaari post 6" loading="lazy">
+      <div class="insta-overlay">📸</div>
+    </div>
+  </div>
+  <div class="insta-follow">
+    <a href="https://www.instagram.com/prettynaari" target="_blank" rel="noopener">Follow @prettynaari on Instagram</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#" class="logo">Pretty<em>Naari</em></a>
+        <p>Trendy. Minimalist. Anti-Tarnish Jewellery.<br>Prepaid Orders Only. No COD.<br>Delivering Pan India.<br>Pune, India.</p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/prettynaari" target="_blank" rel="noopener" class="social-link">📸</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#collections">New Arrivals</a></li>
+          <li><a href="#categories">Rings</a></li>
+          <li><a href="#categories">Necklaces</a></li>
+          <li><a href="#categories">Bangles</a></li>
+          <li><a href="#categories">Earrings</a></li>
+          <li><a href="#categories">Bracelets</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Info</h4>
+        <ul>
+          <li><a href="#how-to-order">How to Order</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#gift-ideas">Gift Ideas</a></li>
+          <li><a href="#style-tips">Style Tips</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="https://www.instagram.com/prettynaari" target="_blank" rel="noopener">@prettynaari</a></li>
+          <li><a href="#">Pune, India</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© PrettyNaari 2026. All rights reserved. Prepaid Orders Only | Pan India Delivery</p>
+      <div class="policy-links">
+        <a href="#">Terms</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Refund Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- CART OVERLAY & SIDEBAR -->
+<div class="cart-overlay" id="cart-overlay"></div>
+<div class="cart-sidebar" id="cart-sidebar">
+  <div class="cart-header">
+    <h2>Your Cart</h2>
+    <button class="close-cart" id="close-cart">&times;</button>
+  </div>
+  <div class="cart-items" id="cart-items">
+    <div class="cart-empty">Your cart is currently empty.</div>
+  </div>
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span>Total:</span>
+      <span id="cart-total-price">Rs. 0</span>
+    </div>
+    <button class="checkout-btn" id="checkout-btn">Checkout Securely</button>
+  </div>
+</div>
+
+<!-- CHECKOUT MODAL -->
+<div class="checkout-modal" id="checkout-modal">
+  <div class="checkout-form-container">
+    <button class="close-checkout" id="close-checkout">&times;</button>
+    <h2>Complete Your Order</h2>
+    <form id="checkout-form">
+      <div class="form-group">
+        <label>Full Name</label>
+        <input type="text" required placeholder="Enter your full name">
+      </div>
+      <div class="form-group">
+        <label>Phone Number</label>
+        <input type="tel" required placeholder="Enter your mobile number">
+      </div>
+      <div class="form-group">
+        <label>Full Address</label>
+        <textarea required placeholder="Enter your complete delivery address"></textarea>
+      </div>
+      <div class="form-group">
+        <label>Pincode</label>
+        <input type="text" required placeholder="Enter your 6-digit pincode">
+      </div>
+      <button type="submit" class="checkout-btn" style="margin-top:10px">Place Order & Pay via UPI</button>
+    </form>
+  </div>
+</div>
+
+<script>
+  // Mobile Menu Logic
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobile-menu');
+  hamburger.addEventListener('click', function() {
+    const open = mobileMenu.classList.toggle('open');
+    hamburger.classList.toggle('open');
+    hamburger.setAttribute('aria-expanded', open);
+  });
+  mobileMenu.querySelectorAll('a').forEach(function(link) {
+    link.addEventListener('click', function() {
+      mobileMenu.classList.remove('open');
+      hamburger.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+    });
+  });
+  document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+    anchor.addEventListener('click', function(e) {
+      const href = this.getAttribute('href');
+      if (href === '#') return;
+      const target = document.querySelector(href);
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+  
+  // Intersection Observer for Animations
+  if ('IntersectionObserver' in window) {
+    const obs = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.product-card,.tip-card,.cat-card,.step-card,.review-card').forEach(function(el) {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(20px)';
+      el.style.transition = 'opacity .5s ease, transform .5s ease';
+      obs.observe(el);
+    });
+  }
+
+  // CART LOGIC
+  let cart = JSON.parse(localStorage.getItem('prettyNaariCart')) || [];
+  
+  const cartBtn = document.getElementById('open-cart');
+  const closeCartBtn = document.getElementById('close-cart');
+  const cartSidebar = document.getElementById('cart-sidebar');
+  const cartOverlay = document.getElementById('cart-overlay');
+  const cartItemsContainer = document.getElementById('cart-items');
+  const cartCountEl = document.getElementById('cart-count');
+  const cartTotalPriceEl = document.getElementById('cart-total-price');
+  const checkoutBtn = document.getElementById('checkout-btn');
+  const checkoutModal = document.getElementById('checkout-modal');
+  const closeCheckoutBtn = document.getElementById('close-checkout');
+  const checkoutForm = document.getElementById('checkout-form');
+
+  function saveCart() {
+    localStorage.setItem('prettyNaariCart', JSON.stringify(cart));
+  }
+
+  function updateCartUI() {
+    cartItemsContainer.innerHTML = '';
+    let totalItems = 0;
+    let totalPrice = 0;
+
+    if (cart.length === 0) {
+      cartItemsContainer.innerHTML = '<div class="cart-empty">Your cart is currently empty.</div>';
+    } else {
+      cart.forEach(item => {
+        totalItems += item.qty;
+        totalPrice += item.price * item.qty;
+        
+        const itemEl = document.createElement('div');
+        itemEl.className = 'cart-item';
+        itemEl.innerHTML = `
+          <img src="${item.img}" alt="${item.name}">
+          <div class="cart-item-info">
+            <div class="cart-item-title">${item.name}</div>
+            <div class="cart-item-price">Rs. ${item.price}</div>
+            <div class="cart-item-actions">
+              <div class="qty-controls">
+                <button class="qty-btn" onclick="updateQty('${item.id}', -1)">-</button>
+                <span class="qty-val">${item.qty}</span>
+                <button class="qty-btn" onclick="updateQty('${item.id}', 1)">+</button>
+              </div>
+              <button class="remove-item" onclick="removeItem('${item.id}')">Remove</button>
+            </div>
+          </div>
+        `;
+        cartItemsContainer.appendChild(itemEl);
+      });
+    }
+
+    cartCountEl.textContent = totalItems;
+    cartTotalPriceEl.textContent = 'Rs. ' + totalPrice;
+    checkoutBtn.style.display = cart.length > 0 ? 'block' : 'none';
+  }
+
+  window.addToCart = function(id, name, price, img) {
+    const existing = cart.find(item => item.id === id);
+    if (existing) {
+      existing.qty += 1;
+    } else {
+      cart.push({ id, name, price: parseInt(price), img, qty: 1 });
+    }
+    saveCart();
+    updateCartUI();
+    openCart();
+  };
+
+  window.updateQty = function(id, change) {
+    const item = cart.find(item => item.id === id);
+    if (item) {
+      item.qty += change;
+      if (item.qty <= 0) {
+        removeItem(id);
+      } else {
+        saveCart();
+        updateCartUI();
+      }
+    }
+  };
+
+  window.removeItem = function(id) {
+    cart = cart.filter(item => item.id !== id);
+    saveCart();
+    updateCartUI();
+  };
+
+  function openCart() {
+    cartSidebar.classList.add('open');
+    cartOverlay.classList.add('open');
+  }
+
+  function closeCart() {
+    cartSidebar.classList.remove('open');
+    cartOverlay.classList.remove('open');
+  }
+
+  cartBtn.addEventListener('click', openCart);
+  closeCartBtn.addEventListener('click', closeCart);
+  cartOverlay.addEventListener('click', closeCart);
+
+  // Add event listeners to "Add to Cart" buttons
+  document.querySelectorAll('.add-to-cart').forEach(btn => {
+    btn.addEventListener('click', function(e) {
+      e.preventDefault();
+      const id = this.getAttribute('data-id');
+      const name = this.getAttribute('data-name');
+      const price = this.getAttribute('data-price');
+      const img = this.getAttribute('data-img');
+      addToCart(id, name, price, img);
+      
+      // Optional visual feedback
+      const originalText = this.textContent;
+      this.textContent = 'Added!';
+      setTimeout(() => { this.textContent = originalText; }, 1500);
+    });
+  });
+
+  // Dummy Checkout Logic
+  checkoutBtn.addEventListener('click', () => {
+    closeCart();
+    checkoutModal.classList.add('open');
+  });
+
+  closeCheckoutBtn.addEventListener('click', () => {
+    checkoutModal.classList.remove('open');
+  });
+
+  checkoutForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    alert('Thank you for your order! Your payment link will be sent shortly.');
+    cart = [];
+    saveCart();
+    updateCartUI();
+    checkoutModal.classList.remove('open');
+    checkoutForm.reset();
+  });
+
+  // Init cart UI on load
+  updateCartUI();
+
+</script>
+</body>
+</html>
